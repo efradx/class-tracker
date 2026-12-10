@@ -119,6 +119,16 @@
       "notes": "",
       "addedBy": "Efraim",
       "createdAt": "2026-12-10T01:42:07.867Z"
+    },
+    {
+      "id": "mxgw6wrjsw05fn",
+      "date": "2026-12-05",
+      "time": "10:00",
+      "hours": 2,
+      "status": "scheduled",
+      "notes": "",
+      "addedBy": "Efraim",
+      "createdAt": "2026-12-10T01:42:36.127Z"
     }
   ],
   "packages": [
